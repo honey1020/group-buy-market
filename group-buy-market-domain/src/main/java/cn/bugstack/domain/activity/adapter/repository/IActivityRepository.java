@@ -3,6 +3,8 @@ package cn.bugstack.domain.activity.adapter.repository;
 import cn.bugstack.domain.activity.model.valobj.GroupBuyActivityDiscountVO;
 import cn.bugstack.domain.activity.model.valobj.SkuVO;
 
+import javax.swing.*;
+
 /**
  * @author Fuzhengwei bugstack.cn @小傅哥
  * @description 活动仓储
@@ -12,6 +14,10 @@ public interface IActivityRepository {
 
     GroupBuyActivityDiscountVO queryGroupBuyActivityDiscountVO(String source, String channel);
 
+    GroupBuyActivityDiscountVO queryGroupBuyActivityDiscountVOWithRedisCache(String source, String channel);
+
     SkuVO querySkuByGoodsId(String goodsId);
+
+    SkuVO querySkuByGoodsIdWithRedisCache(String goodsId);
 
 }
